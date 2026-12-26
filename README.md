@@ -4,7 +4,7 @@ AI and Machine Learning student building projects with Python. My goal is to tra
 
 ## Technologies
 
-- **Currently learning:** Python, SQL and TypeScript
+- **Currently learning:** Python, SQL, TypeScript and AWS
 - **Used in my projects:** JSON and AI APIs
 
 ## Projects

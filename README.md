@@ -4,6 +4,8 @@ AI and Machine Learning student building projects with Python. My goal is to tra
 
 ## Technologies
 
+![Python, SQLite, TypeScript, AWS, Git and GitHub](https://skillicons.dev/icons?i=py,sqlite,ts,aws,git,github)
+
 - **Currently learning:** Python, SQL, TypeScript and AWS
 - **Used in my projects:** JSON and AI APIs
 

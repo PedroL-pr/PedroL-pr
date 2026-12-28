@@ -1,6 +1,6 @@
 # Hi, I'm Pedro
 
-AI and Machine Learning student building projects with Python. My goal is to train my own AI models.
+AI and Machine Learning student. My goal is to train my own AI models.
 
 ## Technologies
 
